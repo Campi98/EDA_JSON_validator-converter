@@ -1,0 +1,48 @@
+@startuml
+annotation java.lang.SuppressWarnings
+class java.io.File
+class java.io.FileWriter
+class java.io.IOException
+class java.math.BigDecimal
+class java.nio.charset.StandardCharsets
+class java.nio.file.Files
+class java.util.ArrayList
+class java.util.HashMap
+class java.util.List
+class java.util.Map
+class java.util.Stack
+class javax.swing.JFileChooser
+class javax.swing.JFrame
+class javax.swing.JOptionPane
+class javax.swing.JPanel
+class javax.swing.SwingUtilities
+class projetoeda.GUI_Json
+class projetoeda.JsonLoader
+class projetoeda.JsonValidator
+class projetoeda.JsonValidator_Array
+class projetoeda.JsonValidator_Object
+class projetoeda.JsonValidator_Outros
+class projetoeda.MainProgram
+projetoeda.GUI_Json ..> java.lang.SuppressWarnings
+projetoeda.GUI_Json ..> java.io.File
+projetoeda.GUI_Json ..> java.io.FileWriter
+projetoeda.GUI_Json ..> java.io.IOException
+projetoeda.GUI_Json ..> java.nio.charset.StandardCharsets
+projetoeda.GUI_Json ..> java.nio.file.Files
+projetoeda.GUI_Json ..> java.util.ArrayList
+projetoeda.GUI_Json ..> javax.swing.JFileChooser
+projetoeda.GUI_Json ..> javax.swing.JFrame
+projetoeda.GUI_Json ..> javax.swing.JOptionPane
+projetoeda.GUI_Json --|> javax.swing.JPanel
+projetoeda.JsonLoader ..> java.util.ArrayList
+projetoeda.JsonLoader ..> java.util.HashMap
+projetoeda.JsonLoader ..> java.util.List
+projetoeda.JsonLoader ..> java.util.Map
+projetoeda.JsonValidator_Array ..> java.util.ArrayList
+projetoeda.JsonValidator_Array ..> java.util.List
+projetoeda.JsonValidator_Object ..> java.util.ArrayList
+projetoeda.JsonValidator_Object ..> java.util.List
+projetoeda.JsonValidator_Object ..> java.util.Stack
+projetoeda.JsonValidator_Outros ..> java.math.BigDecimal
+projetoeda.MainProgram ..> javax.swing.SwingUtilities
+@enduml
